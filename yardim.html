@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- sayfanın dilini Türkçe olarak tanımlıyoruz -->
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Yardım İste</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <!-- SweetAlert2 kütüphanesini internet üzerinden sayfaya ekliyorum böylece daha şık görünüm elde edebileceğim -->
+
+</head>
+<!-- Sayfanın görünen içeriğini başlatır; bgcolor arka plan rengini belirler -->
+<body bgcolor="#eeeeee">
+
+    <!-- sayfanın üst menüsünü tablo şeklinde oluşturur. -->
+    <table width="100%" bgcolor="#cccccc" border="1" cellpadding="10">
+        <!-- menü tablosunda yeni satır açar -->
+        <tr>
+            <!-- ana sayfaya giden bağlantıyı oluşturur-->
+            <th><a href="index.html">Ana Sayfa</a></th>
+            <!-- yardım talebi formunun bulunduğu sayfaya bağlantı verir -->
+            <th><a href="yardim.html">Yardım İste</a></th>
+            <!-- yardım taleplerinin listelendiği sayfaya bağlantı verir -->
+            <th><a href="talep.html">Yardım Talepleri</a></th>
+            <!-- proje hakkında bilgi veren sayfaya bağlantı verir -->
+            <th><a href="hakkinda.html">Hakkında</a></th>
+        </tr>
+    </table>
+
+    
+    <br><br><!-- menü ile form arasında dikey boşluk koyar -->
+
+
+    <center>
+        <!-- formu taşıyan tabloyu oluşturur -->
+        <table width="50%" bgcolor="white" border="1" cellpadding="20">
+            <tr>
+                <td>
+                    <!-- yardım talebi formunun başlığını gösterir -->
+                    <h2>Yardım Talebi Formu</h2>
+
+                    <!-- Formu oluşturur; id javascript'in formu bulmasını sağlar, onsubmit gönderimde talepKaydet(event) fonksiyonunu çalıştırır -->
+                    <form id="yardimFormu" onsubmit="talepKaydet(event)">
+                        <!-- yardım türü alanının etiketini gösterir; bir alt satıra geçer -->
+                        <p><b>Yardım Türü:</b><br>
+                        <!-- Seçim listesi oluşturur; id JavaScript'in seçilen değeri almasını sağlar, required alanın doldurulmasını zorunlu kılar. -->
+                        <select id="yardimTuru" required>
+                            <!-- kullanıcıya ilk seçenek olarak Seçiniz... yazısını gösterir. -->
+                            <option value="">Seçiniz...</option>
+                            <!-- Market Alışverişi seçeneğini listeye ekler -->
+                            <option value="Market Alışverişi">Market Alışverişi</option>
+                            <!-- Eczane seçeneğini listeye ekler -->
+                            <option value="Eczane">Eczane</option>
+                            <!-- Dijital İşlem seçeneğini listeye ekler -->
+                            <option value="Dijital İşlem">Dijital İşlem</option>
+                            <!-- Sosyal Ziyaret seçeneğini listeye ekler -->
+                            <option value="Sosyal Ziyaret">Sosyal Ziyaret</option>
+                        </select>
+                        </p>
+
+                        <!-- mahalle bilgisinin etiketini gösterir -->
+                        <p><b>Mahalle:</b><br>
+                        <!-- Mahalle adı girilecek metin kutusunu oluşturur; id JavaScript'in bu alanı bulmasını, required zorunlu olmasını sağlar -->
+                        <input type="text" id="mahalle" required>
+                        </p>
+
+                        <!-- kişinin uygun olduğu zamanı gireceği alanın etiketini gösterir -->
+                        <p><b>Uygun Zaman:</b><br>
+                        <!-- uygun zaman bilgisini almak için metin kutusu oluşturur -->
+                        <input type="text" id="zaman" required>
+                        </p>
+
+                        <!-- talep hakkında kısa açıklama alanının etiketini gösterir -->
+                        <p><b>Kısa Açıklama:</b><br>
+                        <!-- çok satırlı açıklama kutusu oluşturur; rows satır sayısını, cols sütun genişliğini belirler-->
+                        <textarea id="aciklama" rows="5" cols="40" required></textarea>
+                        </p>
+
+                        <!-- Formu gönderen düğmeyi oluşturur; type submit form gönderimini başlatır -->
+                        <button type="submit">Talebi Gönder</button>
+                        <!-- Form alanlarını temizleyen düğmeyi oluşturur; type reset varsayılan değerleri geri yükler -->
+                        <button type="reset">Temizle</button>
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <!-- aşağıdaki javaScript dosyalarının yüklenme sırasını açıklayan html yorumudur. -->
+    <!-- önce giriş kontrolü, sonra ana işlemler -->
+    <!-- giris.js dosyasını sayfaya bağlar; kullanıcı giriş/kayıt kontrolünü çalıştırır. -->
+    <script src="giris.js"></script>
+    <!-- yasli.js dosyasını sayfaya bağlar; yardım talebini kaydetme işlemini sağlar. -->
+    <script src="yasli.js"></script>
+<!-- görünen sayfa içeriğini kapatır -->
+</body>
+<!-- html belgesini kapatır. -->
+</html>

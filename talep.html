@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr"><!--dili türkçe yapıyorum-->
+<head>
+    <meta charset="UTF-8">
+    <title>Yardım Talepleri</title>
+</head>
+<body bgcolor="#eeeeee" onload="talepleriGoster()">
+
+    <!-- Üst menüyü tablo olarak oluşturur -->
+    <table width="100%" bgcolor="#cccccc" border="1" cellpadding="10">
+        <!-- Menü tablosunda satır açar. -->
+        <tr>
+            <!-- ana sayfaya giden bağlantıyı oluşturur -->
+            <th><a href="index.html">Ana Sayfa</a></th>
+            <!-- yardım formuna giden bağlantıyı oluşturur-->
+            <th><a href="yardim.html">Yardım İste</a></th>
+            <!-- yardım taleplerinin listelendiği sayfaya bağlantı verir -->
+            <th><a href="talep.html">Yardım Talepleri</a></th>
+            <!-- hakkında sayfasına bağlantı verir -->
+            <th><a href="hakkinda.html">Hakkında</a></th>
+        </tr>
+    </table>
+
+    <!-- dikey boşluk bırakır -->
+    <br><br>
+
+    
+    <center><!--  ortalamak için center bölümünü açar -->
+        <!-- Talep listesini taşıyan tabloyu oluşturur   -->
+        <table width="70%" bgcolor="white" border="0" cellpadding="20">
+            <!-- tablo satırını açar. -->
+            <tr>
+                <!-- İçerik hücresini açar. -->
+                <td>
+                    <!-- talep listesinin başlığını gösterir. -->
+                    <h2>Talepler Listesi</h2>
+                    <!-- Kişiye gönüllü olmak için hangi düğmeye basacağını açıklar. -->
+                    <p>Gönüllü olmak istediğiniz talebin altındaki butona tıklayın.</p>
+                    <!-- Bbaşlık ve liste arasına yatay çizgi ekler. -->
+                    <hr>
+
+
+
+                    <!-- javaScriptin oluşturduğu talep kartlarının ekleneceği alanı tanımlar, id talepListesi javaScript tarafından kullanılı -->
+                    <div id="talepListesi"></div>
+
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <!-- yasli.js dosyasını sayfaya bağlar; talepleriGoster ve durumu değiştirme fonksiyonlarını sağlar. -->
+    <script src="yasli.js"></script>
+</body>
+</html>
