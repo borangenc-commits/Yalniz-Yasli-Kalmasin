@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <title>Yardım Talepleri</title>
 </head>
-<body bgcolor="#eeeeee" onload="talepleriGoster()">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<body style="background-image: linear-gradient(rgb(238, 206, 120), rgb(238, 206, 119));color: rgb(0, 0, 0);">
 
     <!-- Üst menüyü tablo olarak oluşturur -->
     <table width="100%" bgcolor="#cccccc" border="1" cellpadding="10">
@@ -24,9 +25,8 @@
     <!-- dikey boşluk bırakır -->
     <br><br>
 
-    
-    <center><!--  ortalamak için center bölümünü açar -->
-        <!-- Talep listesini taşıyan tabloyu oluşturur   -->
+    <center><!-- ortalamak için center bölümünü açar -->
+        <!-- Talep listesini taşıyan tabloyu oluşturur -->
         <table width="70%" bgcolor="white" border="0" cellpadding="20">
             <!-- tablo satırını açar. -->
             <tr>
@@ -36,20 +36,22 @@
                     <h2>Talepler Listesi</h2>
                     <!-- Kişiye gönüllü olmak için hangi düğmeye basacağını açıklar. -->
                     <p>Gönüllü olmak istediğiniz talebin altındaki butona tıklayın.</p>
-                    <!-- Bbaşlık ve liste arasına yatay çizgi ekler. -->
+                    <!-- başlık ve liste arasına yatay çizgi ekler. -->
                     <hr>
 
+                    <!-- İşlem sonrası mesajların textContent ve style.color ile gösterileceği alan -->
+                    <div id="sonuc"></div>
+                    <br>
 
-
-                    <!-- javaScriptin oluşturduğu talep kartlarının ekleneceği alanı tanımlar, id talepListesi javaScript tarafından kullanılı -->
+                    <!-- javaScriptin oluşturduğu talep kartlarının ekleneceği alanı tanımlar -->
                     <div id="talepListesi"></div>
-
                 </td>
             </tr>
         </table>
     </center>
 
     <!-- yasli.js dosyasını sayfaya bağlar; talepleriGoster ve durumu değiştirme fonksiyonlarını sağlar. -->
+     <script src="giris.js"></script>
     <script src="yasli.js"></script>
 </body>
 </html>
