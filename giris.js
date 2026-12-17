@@ -6,7 +6,6 @@ window.onload = function() {
 }
 
 // async: İçinde await kullanılan ve işlemlerin tamamlanmasını bekleyebilen fonksiyon tanımı
-// SweetAlert (Swal) pencereleri ekranda beklerken kodun durması için başına 'async' ekliyorum
 // kullanıcının daha önce kayıtlı olup olmadığını kontrol eden ana fonksiyon
 async function kullaniciKontrol() {
     // localStorage.getItem, tarayıcı hafızasındaki "kullanicilar" kaydını okumak için
