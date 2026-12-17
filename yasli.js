@@ -28,7 +28,7 @@ function talepKaydet(event) {
     let aciklama = document.getElementById("aciklama").value.trim();
     let sonucDiv = document.getElementById("sonuc");
 
-    // 11 haneli rakam kontrolü için RegExp deseni (regex.html ve yapısıyla)
+    // 11 haneli rakam kontrolü için RegExp deseni 
     let telefonDeseni = /^\d{11}$/;
 
     // .length uzunluk kontrolü
