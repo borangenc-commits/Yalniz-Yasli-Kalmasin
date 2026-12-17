@@ -5,11 +5,10 @@
     <meta charset="UTF-8">
     <title>Yardım İste</title>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-        <!-- SweetAlert2 kütüphanesini internet üzerinden sayfaya ekliyorum böylece daha şık görünüm elde edebileceğim -->
-
+    <!-- SweetAlert2 kütüphanesini internet üzerinden sayfaya ekliyorum böylece daha şık görünüm elde edebileceğim -->
 </head>
 <!-- Sayfanın görünen içeriğini başlatır; bgcolor arka plan rengini belirler -->
-<body bgcolor="#eeeeee">
+<body style="background-image: linear-gradient(rgb(238, 206, 120), rgb(238, 206, 119)); color: rgb(0, 0, 0);">
 
     <!-- sayfanın üst menüsünü tablo şeklinde oluşturur. -->
     <table width="100%" bgcolor="#cccccc" border="1" cellpadding="10">
@@ -26,20 +25,18 @@
         </tr>
     </table>
 
-    
     <br><br><!-- menü ile form arasında dikey boşluk koyar -->
-
 
     <center>
         <!-- formu taşıyan tabloyu oluşturur -->
-        <table width="50%" bgcolor="white" border="1" cellpadding="20">
+        <table width="50%" bgcolor="white" cellpadding="20">
             <tr>
                 <td>
                     <!-- yardım talebi formunun başlığını gösterir -->
                     <h2>Yardım Talebi Formu</h2>
 
                     <!-- Formu oluşturur; id javascript'in formu bulmasını sağlar, onsubmit gönderimde talepKaydet(event) fonksiyonunu çalıştırır -->
-                    <form id="yardimFormu" onsubmit="talepKaydet(event)">
+                    <form id="yardimFormu">
                         <!-- yardım türü alanının etiketini gösterir; bir alt satıra geçer -->
                         <p><b>Yardım Türü:</b><br>
                         <!-- Seçim listesi oluşturur; id JavaScript'in seçilen değeri almasını sağlar, required alanın doldurulmasını zorunlu kılar. -->
@@ -69,29 +66,37 @@
                         <input type="text" id="zaman" required>
                         </p>
 
+                        <!-- 11 haneli telefon numarası giriş alanı -->
+                        <p><b>Telefon Numarası:</b><br>
+                        <input type="text" id="telefonGiris" placeholder="05XXXXXXXXX" required>
+                        </p>
+
                         <!-- talep hakkında kısa açıklama alanının etiketini gösterir -->
                         <p><b>Kısa Açıklama:</b><br>
                         <!-- çok satırlı açıklama kutusu oluşturur; rows satır sayısını, cols sütun genişliğini belirler-->
                         <textarea id="aciklama" rows="5" cols="40" required></textarea>
                         </p>
 
-                        <!-- Formu gönderen düğmeyi oluşturur; type submit form gönderimini başlatır -->
-                        <button type="submit">Talebi Gönder</button>
+                        <!-- Formu gönderen düğmeyi oluşturur; dom.html dosyasındaki fare olayları eklendi -->
+                        <button type="submit" id="gonderButonu">Talebi Gönder</button>
                         <!-- Form alanlarını temizleyen düğmeyi oluşturur; type reset varsayılan değerleri geri yükler -->
                         <button type="reset">Temizle</button>
                     </form>
+
+                    <br>
+                    <!-- dom.html ve hfta10.html mantığıyla fare hareketi bilgisini gösterir -->
+                    <div id="fareBilgi"></div>
+                    <!-- örnek.html ve örnek2.html dosyalarındaki gibi doğrulama ve kayıt sonucunu gösterir -->
+                    <div id="sonuc"></div>
                 </td>
             </tr>
         </table>
     </center>
 
-    <!-- aşağıdaki javaScript dosyalarının yüklenme sırasını açıklayan html yorumudur. -->
     <!-- önce giriş kontrolü, sonra ana işlemler -->
     <!-- giris.js dosyasını sayfaya bağlar; kullanıcı giriş/kayıt kontrolünü çalıştırır. -->
     <script src="giris.js"></script>
     <!-- yasli.js dosyasını sayfaya bağlar; yardım talebini kaydetme işlemini sağlar. -->
     <script src="yasli.js"></script>
-<!-- görünen sayfa içeriğini kapatır -->
 </body>
-<!-- html belgesini kapatır. -->
 </html>
